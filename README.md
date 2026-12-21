@@ -1,10 +1,6 @@
 # 🐍 Python Courses — Complete Learning Repository
 
-![Python](https://shields.io)
-![Commits](https://shields.io)
-![Status](https://shields.io)
-
-> *"Ye mera repo he — I go to Python classes, hence this repository."*
+> *"Ye mera repo hai — I go to Python classes, hence this repository."*
 
 A comprehensive, hands-on archive of Python programs, class exercises, problem-solving drills, and mini-projects documented throughout my Python programming coursework. With **248+ commits**, this repository tracks step-by-step progress from foundational syntax to advanced concepts across seven structured modules.
 
